@@ -1,0 +1,14 @@
+C:\Users\wilfredol\source\repos\ReporteDeNotas\bin\Debug\ReporteDeNotas.exe.config
+C:\Users\wilfredol\source\repos\ReporteDeNotas\bin\Debug\ReporteDeNotas.exe
+C:\Users\wilfredol\source\repos\ReporteDeNotas\bin\Debug\ReporteDeNotas.pdb
+C:\Users\wilfredol\source\repos\ReporteDeNotas\obj\Debug\ReporteDeNotas.csproj.AssemblyReference.cache
+C:\Users\wilfredol\source\repos\ReporteDeNotas\obj\Debug\ReporteDeNotas.frmNotas.resources
+C:\Users\wilfredol\source\repos\ReporteDeNotas\obj\Debug\ReporteDeNotas.Properties.Resources.resources
+C:\Users\wilfredol\source\repos\ReporteDeNotas\obj\Debug\ReporteDeNotas.csproj.GenerateResource.cache
+C:\Users\wilfredol\source\repos\ReporteDeNotas\obj\Debug\ReporteDeNotas.csproj.CoreCompileInputs.cache
+C:\Users\wilfredol\source\repos\ReporteDeNotas\obj\Debug\ReporteDeNotas.exe
+C:\Users\wilfredol\source\repos\ReporteDeNotas\obj\Debug\ReporteDeNotas.pdb
+C:\Users\wilfredol\source\repos\ReporteDeNotas\bin\Debug\ReporteDeNotas.exe.manifest
+C:\Users\wilfredol\source\repos\ReporteDeNotas\bin\Debug\ReporteDeNotas.application
+C:\Users\wilfredol\source\repos\ReporteDeNotas\obj\Debug\ReporteDeNotas.exe.manifest
+C:\Users\wilfredol\source\repos\ReporteDeNotas\obj\Debug\ReporteDeNotas.application
