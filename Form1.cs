@@ -84,20 +84,27 @@ namespace ReporteDeNotas
                 MessageBox.Show("Debe ingresar una nota válida entre 1 y 10.");
                 return;
             }
+            
+              decimal notaFinal;
+           //Sumar las tres notas ingresadas y dividir para obtener su promedio
+             notaFinal = (nota + nota2 + nota3)/3;
 
             // En esta seccion se obtienen los valores
             string seccion = chkSeccion.CheckedItems[0].ToString(); 
             string materia = lstMateria.SelectedItem.ToString();
             string grado = lstGrado.SelectedItem.ToString();
             string nombre = txtNombre.Text.Trim();
-            string estado = nota >= 6 ? "Aprobado" : "Reprobado";
+             
+            string estado = notaFinal >= 6 ? "Aprobado" : "Reprobado";
 
             // Se agrega el registro en la etiqueta
-            lblResultados.Text += $"{seccion}           \t{materia}      \t{nombre}             \t{grado}\t{nota}\t{estado}\n";
+            lblResultados.Text += $"{seccion}           \t{materia}      \t{nombre}             \t{grado}            \t{ nota }          \t{  estado}\n";
 
             // Limpiar campos
             txtNombre.Clear();
             txtNota.Clear();
+            textBox1.Clear();
+            textBox2.Clear();
             lstMateria.ClearSelected();
             lstGrado.ClearSelected();
             for (int i = 0; i < chkSeccion.Items.Count; i++)
@@ -105,11 +112,10 @@ namespace ReporteDeNotas
                 chkSeccion.SetItemChecked(i, false);
             }
 
-        }
-
         private void btnSalir_Click(object sender, EventArgs e)
         {
             Application.Exit();
         }
     }
 }
+
